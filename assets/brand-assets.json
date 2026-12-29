@@ -1,0 +1,83 @@
+{
+  "description": "User-selected Fotor branding presets preserved for reuse. Prefer explicitly requested newer presets.",
+  "watermark": {
+    "file": "made-with-fotor-app.png",
+    "sha256": "a697869cfacfa13619c5850b557cb0c9cf8b4e3316ccf651bfadde612e0a71d3",
+    "text": "Made with Fotor App",
+    "native_width": 1016,
+    "native_height": 404,
+    "reference_preset_name": "My presets31",
+    "reference_nested_canvas": {
+      "ratio": "original",
+      "width": 1071,
+      "height": 1920,
+      "background": null
+    },
+    "reference_clip_transform": {
+      "scale": {
+        "x": 0.3273826776488349,
+        "y": 0.3273826776488349
+      },
+      "rotation": 0.0,
+      "rotation3d": [],
+      "transform": {
+        "x": 0.06282722513089056,
+        "y": -0.6832844574780059
+      },
+      "flip": {
+        "vertical": false,
+        "horizontal": false
+      },
+      "alpha": 1.0
+    },
+    "application": "Entire main content, ending when the App Store card begins. Do not duplicate an existing watermark."
+  },
+  "app_store": {
+    "file": "fotor-app-store-endcard.mp4",
+    "sha256": "d8f406e2fa376de5ebe855f7726a38c43d4cfaf8f84823c770acd215cbefafdf",
+    "width": 720,
+    "height": 1280,
+    "fps": "30/1",
+    "frames": 23,
+    "duration_seconds": 0.766667,
+    "audio_preserved": true,
+    "source_preset_name": "My presets6",
+    "reference_nested_canvas": {
+      "ratio": "original",
+      "width": 1098,
+      "height": 1920,
+      "background": null
+    },
+    "reference_clip_transform": {
+      "scale": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "rotation": 0.0,
+      "rotation3d": [],
+      "transform": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "flip": {
+        "vertical": false,
+        "horizontal": false
+      },
+      "alpha": 1.0
+    },
+    "bundled_source_start_seconds": 0,
+    "original_source_frame_range_zero_based_half_open": [
+      242,
+      265
+    ],
+    "note": "Bundled clip is already trimmed. Use from 0; do not apply the original 8.066667-second offset again."
+  },
+  "reference_main_canvas": {
+    "ratio": "original",
+    "width": 1080,
+    "height": 1920,
+    "background": null
+  },
+  "saved_on": "2026-11-16",
+  "caveat": "Canvas and transform interpretation must be checked against the current CapCut schema. These are preserved user presets, not a universal layout requirement."
+}

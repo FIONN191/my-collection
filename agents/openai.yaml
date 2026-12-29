@@ -1,0 +1,4 @@
+interface:
+  display_name: "my collection"
+  short_description: "每期按 IG 和 TikTok 人气与流量安排出场，制作收藏室首帧、剪辑和画廊"
+  default_prompt: "使用 $my-collection 策划本期收藏室，先按 Instagram 和 TikTok 的人气与流量排好出场顺序，再完成我指定的制作阶段。"
